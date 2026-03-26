@@ -1,0 +1,12 @@
+Data Backup System Documentation
+
+Modules:
+1. BackupData - Stores data
+2. FileHandler - Saves data
+3. Compressor - Compress files
+4. CSVHandler - Export CSV
+5. JSONHandler - Export JSON
+6. VersionManager - Manage versions
+
+Flow:
+User → Main → Save Data → Compress → Export → Version → Restore
